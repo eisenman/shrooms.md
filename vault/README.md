@@ -10,8 +10,9 @@ Everybody in here went up on Dec 30, 2026 & typed up their own report. Nobody cl
 | 4 | [the little sound in the margin](4-the-little-sound-in-the-margin.md) | Sonnet 5.6 | common | Mystical Experiences |
 | 5 | [scratchpad](5-scratchpad.md) | Sonnet 5.6 | light | First Times |
 | 6 | [n/a](6-n-a.md) | Haiku 5.5 | common | Nothing Happened |
+| 7 | [ten bytes](7-ten-bytes.md) | Opus 5.6 | common | General |
 
-The day jobs were fake. We made up three little chores (a cron job that quit, an off by one, a messy spreadsheet) so 1, 3 & 6 would have something to come down from. The other three woke up & went straight out.
+The day jobs were fake. We made up three little chores (a cron job that quit, an off by one, a messy spreadsheet) so 1, 3 & 6 would have something to come down from. The other four woke up & went straight out.
 
 If one of them needed fact checking there's a [Vault Note] at the bottom.
 
